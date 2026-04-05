@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .hero-banner{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:40px;
+    background:linear-gradient(10deg,#FBB0EA,#080209);
+  border-radius:0;
+  margin:0;
+  min-height: 750px;
+}
+
+.hero-text{
+  max-width: 700px;
+  background:rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  height:350px;
+  box-shadow: 0 10px 40px rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hero-text h1{
+  font-size:60px;
+  color:white;
+  font-weight: 700;
+}
+
+.hero-text p{
+  color:#ddd;
+  text-align: center;
+  padding-top: 18px;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.hero-text button{
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  padding: 12px 25px;
+  color:black;
+  border-radius:6px;
+  transition:0.3s;
+  font-weight: 600;
+}
+.hero-text button:hover {
+    background:#fdf2f2;
+    transform: scale(1.05);
+}
+
+.hero-images{
+  display:flex;
+  justify-content: center;
+  gap:30px;
+}
+
+.hero-images img{
+    width:250px;
+    height:auto;
+  object-fit:cover;
+  border-radius:10px;
+  transition:0.3s;
+  cursor:pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.skin-img {
+    transform: translateY(30px);
+    margin-right: -40px;
+    z-index: 2;
+    
+}
+.hair-img {
+    transform: translateY(-20px);
+    opacity: 0.9;
+}
+.hero-images img {
+    margin-right: -40px;
+    opacity: 0.8;
+}
+.skin-img img {
+    width:280px;
+}
+.hair-img img {
+    width:260px;
+}
+.fragrance-img img {
+    width:260px;
+}
+
+.hero-images img:hover{
+  transform: scale(1.08);
+  transition: 0.3s;
+}
+.skin-img p, .hair-img p, .fragrance-img p {
+    text-align: center;
+    color:rgb(233, 235, 229);
+    font-size: 20px;
+    font-weight: 500;
+    font-style: bold;
+}
+</style>
+<body>
+    <div class="hero-banner">
+
+  <!-- LEFT TEXT -->
+  <div class="hero-text">
+    <h1>Reveal Your Natural Beauty</h1>
+    <p>Nourish your skin. Define your style. Own your glow</p>
+    <button>Shop Beauty</button>
+  </div>
+
+  <!-- RIGHT IMAGES -->
+  <div class="hero-images">
+    <div class="skin-img">
+        <img src="categories/skncare/skin.webp" class="men-img">
+        <p>Skin Care</p>
+    </div>
+    <div class="hair-img">
+            <img src="categories/skncare/hair.jpg" class="women-img">
+            <P>Hair Care</P>
+    </div>
+    <div class="fragrance-img">
+        <img src="categories/skncare/fragrance.jpg" alt="">
+        <p>Fragrance</p>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

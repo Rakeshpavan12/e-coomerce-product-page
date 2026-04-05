@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ac</title>
+</head>
+<body>
+       <style>
+         .rating{
+        color:gold;
+        font-size: 18px;
+        margin-left:30px;
+        margin-top: 15px;
+
+    }
+    .rating span {
+        color:gray;
+        font-size: 14px;
+        margin-left: 10px;
+    }
+    </style>
+    <div class="product-detail">
+        <div class="pro-left">
+                        <button class="arrow left" onclick="prevImg()">❮</button>
+                        <img id="productimg"src="arrival/shoe/shoe1.webp" class="product-img"alt="">
+    <button class="arrow right" onclick="nextImg()">❯</button>
+        </div>
+    <div class="pro-right">
+        <h4>
+            Nike Men Air Force 1 '07 Sneaker
+
+        </h4>
+        <ul>
+            <li class="price1">Price:₹8,195 </li>
+            <li>MRP: <del>₹8,195.63</del><span style="margin-left: 7px;">(Inclusive of all taxes)</span></li>
+            <li>You Save: 0(No Discount)</li>
+            <li>EMIs (Credit Cards) from ₹383/month | View-Plans FREE Shipping!
+            </li>
+        </ul>
+          <div class="rating">
+        ⭐⭐⭐☆☆
+        <span>(25 reviews)</span>
+        </div>
+
+        <div class="pro-button">
+            <button class="addBtn">🛒ADD TO CART</button>
+            <button class="buyBtn">🛒BUY NOW</button>
+        </div>
+    </div>
+
+    </div>
+</body>
+<script>
+    let images = [
+        "arrival/shoe/shoe1.webp",
+        "arrival/shoe/shoe2.webp",
+        "arrival/shoe/shoe4.webp",
+        "arrival/shoe/shoe5.webp"
+    ];
+</script>
+<script src="script.js"></script>
+</html>

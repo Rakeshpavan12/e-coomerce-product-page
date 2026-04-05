@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ac</title>
+</head>
+<body>
+    <style>
+    .rating{
+        color:gold;
+        font-size: 18px;
+        margin-left:30px;
+        margin-top: 15px;
+
+    }
+    .rating span {
+        color:gray;
+        font-size: 14px;
+        margin-left: 10px;
+    }
+    </style>
+    <div class="product-detail">
+        <div class="pro-left">
+                        <button class="arrow left" onclick="prevImg()">❮</button>
+                        <img id = "productimg" src="arrival/pods.webp" class="product-img"alt="">
+    <button class="arrow right" onclick="nextImg()">❯</button>
+        </div>
+    <div class="pro-right">
+        <h4>Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation, Live Translation, Heart Rate Sensing, Bluetooth Headphones, Spatial Audio, High-Fidelity Sound, USB-C Charging
+
+        </h4>
+        <ul>
+            <li class="price1">Price: ₹23,900</li>
+            <li>MRP: <del>₹25,490 </del>(Inclusive of all taxes)</li>
+            <li>You Save: 7%(₹200)</li>
+            <li>EMIs (Credit Cards) from ₹843/month | View-Plans FREE Shipping!
+            </li>
+        </ul>
+        <div class="rating">
+        ⭐⭐⭐☆☆
+        <span>(25 reviews)</span>
+        </div>
+        <div class="pro-button">
+            <button class="addBtn">🛒ADD TO CART</button>
+            <button class="buyBtn">🛒BUY NOW</button>
+        </div>
+    </div>
+
+    </div>
+</body>
+<script>
+    let images = [
+        "arrival/pods.webp",
+        "arrival/pods1.png",
+        "arrival/pods3.jpg",
+        "arrival/pods4.jpg",
+        "arrival/pods5.jpg"
+    ];
+</script>
+<script src="script.js"> </script>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+    .hero-banner{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+  background:linear-gradient(10deg,#0f0f0f,#1a1a2e);
+  border-radius:0;
+  margin:0;
+  min-height: 50vh;
+}
+
+.hero-text{
+  max-width: 700px;
+  background:rgba(0,0,0,0.5);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  height:250px;
+  box-shadow: 0 10px 40px rgba(255,255,255,0.08);
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-text h1{
+  font-size:52px;
+  color:white;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-text p{
+  color:#ddd;
+  text-align: center;
+  padding-top: 18px;
+}
+
+.hero-text button{
+  background:linear-gradient(-150deg,black,rgb(35, 35, 72));
+  padding: 12px 25px;
+  color:white;
+  border-radius:6px;
+  transition:0.3s;
+  font-weight: 500;
+  margin-top: 20px;
+}
+.hero-text button:hover {
+    background:#d2d8a1;
+    transform: scale(1.1);
+}
+    .accessories {
+    background:#121212;
+    padding: 60px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.acc-item {
+    width:220px;
+    text-align: center;
+    transition: 0.3s;
+    padding:15px;
+    border-radius: 15px;
+    background: #1a1a1a;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+.acc-item a {
+    text-decoration: none;
+    color:white;
+}
+
+.acc-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.acc-item h3 {
+    font-weight: 500;
+}
+
+/* 🔥 Hover effect */
+.acc-item:hover {
+    transform: translateY(-12px) scale(1.05);
+}
+
+.acc-item:hover {
+    box-shadow: 0 10px 30px rgba(10, 10, 10, 0.6);
+}
+    </style>
+    <title>Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="hero-banner">
+
+  <!-- LEFT TEXT -->
+  <div class="hero-text">
+    <h1>Finish Your Fit with Style</h1>
+    <p>Small details.Big impact</p>
+    <button>Explore</button>
+  </div>
+  </div>
+    <div class="accessories">
+    <div class="acc-item">
+        <a href="watches.html" class="acc-card">
+    <img src="categories/accesories/watch.jpg">
+    <h3>Watches</h3>
+  </a>
+    </div>
+    <div class="acc-item"><a href="sunglasses.html" class="acc-card">
+    <img src="categories/accesories/glasses.jpg">
+    <h3>Sunglasses</h3>
+  </a>
+</div>
+<div class="acc-item"> <a href="bags.html" class="acc-card">
+    <img src="categories/accesories/back.avif">
+    <h3>Bags</h3>
+  </a>
+</div>
+<div class="acc-item">
+      <a href="earbuds.html" class="acc-card">
+    <img src="categories/accesories/rings.jpg">
+    <h3>Earbuds</h3>
+  </a>
+</div>
+
+</div>
+
+</body>
+</html>
