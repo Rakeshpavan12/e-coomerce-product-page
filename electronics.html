@@ -107,19 +107,44 @@
   <!-- RIGHT IMAGES -->
   <div class="hero-images">
     <div class="mobile-img">
-        <img src="categories/electronics/mobile.webp" class="men-img">
+        <img src="categories/electronics/mobile.webp"  onclick="showproducts('mobile')">
     </div>
     <div class="headphone-img">
-            <img src="categories/electronics/headphones.avif" class="women-img">
+            <img src="categories/electronics/headphones.avif" onclick="showproducts('headphone')">
     </div>
     <div class="laptop-img">
-        <img src="categories/electronics/laptop.avif" alt="">
+        <img src="categories/electronics/laptop.avif" onclick="showproducts('Laptop')">
 
     </div>
 
   </div>
 
 </div>
+<script>
+  function showProducts(type){
+  const section = document.getElementById("products-section");
+
+  section.innerHTML = ""; // clear old
+
+  const filtered = products.filter(p => p.type === type);
+
+  filtered.forEach(p => {
+    const div = document.createElement("div");
+    div.className = "card";
+
+    div.innerHTML = `
+      <img src="${p.image}">
+      <h3>${p.name}</h3>
+      <p>₹${p.price}</p>
+    `;
+
+    section.appendChild(div);
+  });
+
+  // smooth scroll (THIS MAKES IT PREMIUM)
+  section.scrollIntoView({ behavior: "smooth" });
+}
+</script>
 
 </body>
 </html>
