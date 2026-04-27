@@ -107,7 +107,7 @@
   <!-- RIGHT IMAGES -->
   <div class="hero-images">
     <div class="mobile-img">
-        <img src="categories/electronics/mobile.webp"  onclick="showproducts('mobile')">
+        <img src="categories/electronics/mobile.webp"  onclick="showproducts('phone')">
     </div>
     <div class="headphone-img">
             <img src="categories/electronics/headphones.avif" onclick="showproducts('headphone')">
@@ -118,33 +118,47 @@
     </div>
 
   </div>
+  <div id="products-section" style="display: none;">
+    <div id="products-container"></div>
+  </div>
 
 </div>
 <script>
-  function showProducts(type){
-  const section = document.getElementById("products-section");
+  const products = [
+  {name:"iPhone 13", category:"phone", price:50000, img:"..."},
+  {name:"Samsung Galaxy", category:"phone", price:30000, img:"..."},
+  {name:"HP Laptop", category:"laptop", price:60000, img:"..."},
+  {name:"Dell Laptop", category:"laptop", price:55000, img:"..."}
+];
+function showproducts(category){
+  // hide banner
+  document.querySelector("hero-banner").style.display = "none";
 
-  section.innerHTML = ""; // clear old
+  // show products section
+  document.getElementById("products-section").style.display = "block";
 
-  const filtered = products.filter(p => p.type === type);
+  // filter products
+  const filtered = products.filter(p => p.category === category);
 
-  filtered.forEach(p => {
+  displayProducts(filtered);
+}
+function displayProducts(list){
+  const container = document.getElementById("products-container");
+  container.innerHTML = "";
+
+  list.forEach(p => {
     const div = document.createElement("div");
     div.className = "card";
 
     div.innerHTML = `
-      <img src="${p.image}">
+      <img src="${p.img}">
       <h3>${p.name}</h3>
       <p>₹${p.price}</p>
     `;
 
-    section.appendChild(div);
+    container.appendChild(div);
   });
-
-  // smooth scroll (THIS MAKES IT PREMIUM)
-  section.scrollIntoView({ behavior: "smooth" });
 }
 </script>
-
 </body>
 </html>
