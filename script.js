@@ -46,3 +46,10 @@ addbtn.addEventListener("click",()=> {
     }
 
 
+//electronics
+
+
+
+//fq
+
+

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fashion</title>
+</head>
+<link rel="stylesheet" href="../css/fashion.css">
+
+<body>
+    <div class="hero-banner">
+
+
+  <!-- LEFT TEXT -->
+  <div class="hero-text">
+    <h1>Elevate Your Style</h1>
+    <p>Upgrade Your Wardrobe</p>
+    <button>Explore</button>
+  </div>
+
+  <!-- RIGHT IMAGES -->
+  <div class="hero-images">
+    <div class="men-img">
+        <img src="../images/categories/Fashion/men.webp" class="men-img" onclick="filterCategory('men')">
+    </div>
+    <div class="women-img">
+            <img src="../images/categories/Fashion/women1.jpg" onclick="filterCategory('women')" class="women-img">
+    </div>
+
+  </div>
+
+</div>
+        <div class="filters">
+          <div id="men-filters">
+  <button onclick="filterType('Shirt')">Shirts</button>
+  <button onclick="filterType('Jeans')">Jeans</button>
+  <button onclick="filterType('Tops')">Sweatshirts</button>
+  </div>
+  <div id="women-filters">
+  <button onclick="filterType('Shirt')">Shirts</button>
+  <button onclick="filterType('Jeans')">Jeans</button>
+  <button onclick="filterType('Tops')">Tops</button>
+  </div>
+  </div>
+    <div id="products-container">
+      <h2>Our trendy products</h2>
+    </div>
+  <script src="../js/fashion.js"></script>
+
+
+</body>
+
+</html>

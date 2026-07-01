@@ -1,0 +1,100 @@
+.hero-banner {
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+            padding:60px 80px;
+            background: linear-gradient(to right,#1d523b,#bddfbc);
+            min-height:70vh;
+        }
+        .hero-text {
+            max-width: 50%;
+            background: rgba(255,255,255,0.6);
+            padding:25px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+        .hero-text h1{
+            font-size:50px;
+            color:green;
+            font-weight: 700;
+        }
+        .hero-text p {
+            margin:15px 0;
+            color:rgb(38, 195, 38)
+        }
+        .hero-text button {
+            padding:10px 20px;
+            border:none;
+            border-radius:6px;
+            cursor: pointer;
+        }
+        .hero-text button:hover {
+            background: #1b5e20;
+        }
+        .hero-images {
+            flex:1;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .grocerie-img {
+            width:450px;
+            height:300px;
+            border-radius: 20px;
+            transition: 0.3s;
+            box-shadow: 0 10px 5px rgba(0,0,0,0.15);
+
+        }
+        .grocerie-img img {
+            width:100%;
+            height:100%;
+            object-fit: cover;
+            border-radius: 15px;
+            }
+        .grocerie-img:hover {
+            transform:scale(1.05);
+        }
+        .categories {
+    background: #191717;
+    padding: 65px 85px;
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: -20px;
+}
+
+.category-card {
+    text-decoration: none;
+    width: 230px;
+    transition: 0.3 ease
+    ;
+}
+
+.category-card div {
+    background: #161515;
+    padding: 23px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.category-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.category-card h3 {
+    color: white;
+}
+
+.category-card:hover div {
+    transform: translateY(-10px) scale(1.05);
+    background: #082a0a;
+}

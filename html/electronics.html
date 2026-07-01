@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="../css/electronics.css">
+<body>
+    <div class="hero-banner">
+
+  <!-- LEFT TEXT -->
+  <div class="hero-text">
+    <h1>Shop the Future of Tech</h1>
+    <p>Discover powerful devices built for speed,style & performance</p>
+    <button>Explore</button>
+  </div>
+
+  <!-- RIGHT IMAGES -->
+  <div class="hero-images">
+    <div class="mobile-img">
+        <img src="../images/categories/electronics/mobile.webp"  onclick="showproducts('phone')">
+    </div>
+    <div class="headphone-img">
+            <img src="../images/categories//electronics/headphones.avif" onclick="showproducts('headphone')">
+    </div>
+    <div class="laptop-img">
+        <img src="../images/categories/electronics/laptop.avif" onclick="showproducts('Laptop')">
+
+    </div>
+
+  </div>
+  <div id="products-section" style="display: none;">
+    <div id="products-container"></div>
+  </div>
+
+</div>
+</body>
+</html>
